@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="theme-color" content="#181c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pokopia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<title>Pokémon Pokopia — Mosse di Ditto</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav id="nav">
+  <h1>Pokémon Pokopia</h1>
+  <div class="sub">Guida passo per passo</div>
+  <a href="index.html">Home</a>
+  <div class="group">Storia</div>
+  <a href="landa.html">1 · Landa Rinsecchita <span class="pct gp" data-page="landa.html"></span></a>
+  <a href="costa.html">2 · Costa Uggiolina <span class="pct gp" data-page="costa.html"></span></a>
+  <a href="monti.html">3 · Monti Spigoloni <span class="pct gp" data-page="monti.html"></span></a>
+  <a href="isole.html">4 · Isole Brillantine <span class="pct gp" data-page="isole.html"></span></a>
+  <a href="finale.html">5 · Titoli di coda e post-game <span class="pct gp" data-page="finale.html"></span></a>
+  <div class="group">Elenchi</div>
+  <a href="missioni.html">Missioni e richieste <span class="pct gp" data-page="missioni.html"></span></a>
+  <a href="pokedex.html">Pokédex <span class="pct gp" data-page="pokedex.html"></span></a>
+  <a href="habitatdex.html">Habitatdex <span class="pct gp" data-page="habitatdex.html"></span></a>
+  <a href="mosse.html" aria-current="page">Mosse di Ditto <span class="pct gp" data-page="mosse.html"></span></a>
+  <a href="index.html#sources">Fonti</a>
+  <button id="reset" type="button">Azzera le spunte</button>
+  <div class="sync" id="syncStatus"></div>
+  <div class="pnote">Guida amatoriale per uso personale, non ufficiale e non affiliata a Nintendo o The Pokémon Company.</div>
+  <button id="exportBtn" type="button">Scarica una copia dei progressi</button>
+  <label class="imp">Carica una copia<input type="file" id="importFile" accept="application/json,.json"></label>
+</nav>
+<button class="menu-btn" id="menuBtn" type="button">Indice</button>
+<div class="scrim" id="scrim"></div>
+<header class="mbar"><div><b>Pokémon Pokopia</b><span class="zone" id="mbZone">Mosse di Ditto</span></div><button id="menuBtn2" type="button">Indice</button></header>
+<main>
+<section id="moves">
+  <h2>Mosse di Ditto — riepilogo</h2>
+  <p class="lead">Chi te le insegna e cosa sbloccano. Spunta quelle che hai già imparato. I potenziamenti con il cibo durano un tempo limitato.</p>
+  <table class="list ck" data-prefix="mv">
+    <thead><tr><th></th><th>Mossa</th><th>Da chi / dove</th><th>A cosa serve</th></tr></thead>
+    <tbody>
+      <tr><td><input type="checkbox" data-id="mv1"></td><td><span class="mv">Pistolacqua</span></td><td>Squirtle · Landa</td><td>Bagna terreno e piante. Con la zuppa aumenta la gittata.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv2"></td><td><span class="mv">Fogliame</span></td><td>Bulbasaur · Landa</td><td>Strappa l'erba. Con l'insalata fa crescere le lenticchie d'acqua e stacca il muschio da roccia e pavimenti.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv3"></td><td><span class="mv">Taglio</span></td><td>Scyther · Landa</td><td>Taglia alberi, erba e cataste di legno. Con il pane taglia a distanza e anche le grate di metallo.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv4"></td><td><span class="mv">Spaccaroccia</span></td><td>Hitmonchan · Landa</td><td>Rompe i materiali morbidi (erba, terra, sabbia). Con l'Hamburger Steak rompe per un po' anche pietra e acciaio.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv5"></td><td><span class="mv">Aratro</span></td><td>Drilbur · Landa</td><td>Ara la terra per seminare.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv6"></td><td><span class="mv">Splash</span></td><td>Magikarp · Landa</td><td>Salto con R.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv7"></td><td><span class="mv">Surf</span></td><td>Lapras · Costa</td><td>Premi B sull'acqua per nuotare. Il potenziamento con il frullato richiede il DLC.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv8"></td><td><span class="mv">Mimetismo</span></td><td>Zorua · fuori dal Pokémon Center della Costa</td><td>Trasforma Ditto in oggetti. Non serve alla storia, è pensata soprattutto per il multigiocatore.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv9"></td><td><span class="mv"><span class="en">Suck up liquids</span></span></td><td>Wooper di Paldea · Costa</td><td>Potenzia l'aspirazione con Y: puoi aspirare acqua, fango e acqua termale.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv10"></td><td><span class="mv">Sub</span></td><td>Manaphy · isola nell'oceano, dopo la storia della Costa</td><td>Immersione. Serve per la zona dell'Expansion Pass. Richiede il gioco aggiornato.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv11"></td><td><span class="mv">Forza</span></td><td>Machoke · Monti</td><td>Spinge massi e blocchi.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv12"></td><td><span class="mv">Rotolamento</span></td><td>Graveler · Monti</td><td>Rompe i blocchi più in fretta di Spaccaroccia. Con l'Hamburger Steak è ottimo per i minerali.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv13"></td><td><span class="mv"><span class="en">Glide</span></span></td><td>Dragonite · Isole</td><td>Salta con R, poi premi di nuovo R per planare.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv14"></td><td><span class="mv">Cascata</span></td><td>Gyarados · sotto le cascate delle Isole</td><td>Mentre fai Surf, premi A per risalire le cascate.</td></tr>
+      <tr><td><input type="checkbox" data-id="mv15"></td><td><span class="mv">Magnetascesa</span></td><td>Magnemite · post-game, Landa</td><td>Voli su e giù, piazzi blocchi e assorbi quelli davanti a te.</td></tr>
+    </tbody>
+  </table>
+  <p class="it">Le mosse che esistono nella serie principale hanno il loro nome ufficiale italiano. Splash è la mossa di Magikarp: alcune guide inglesi la chiamano "Jump". Planare e l'aspirazione dei liquidi non sono mosse della serie, quindi il nome italiano esatto non l'ho trovato.</p>
+</section>
+
+<nav class="pager" aria-label="Pagine"><a href="habitatdex.html"><small>← Indietro</small>Habitatdex</a></nav>
+</main>
+</div>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+</script>
+</body>
+</html>

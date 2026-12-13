@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="theme-color" content="#181c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pokopia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<title>Pokémon Pokopia — Pokédex</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav id="nav">
+  <h1>Pokémon Pokopia</h1>
+  <div class="sub">Guida passo per passo</div>
+  <a href="index.html">Home</a>
+  <div class="group">Storia</div>
+  <a href="landa.html">1 · Landa Rinsecchita <span class="pct gp" data-page="landa.html"></span></a>
+  <a href="costa.html">2 · Costa Uggiolina <span class="pct gp" data-page="costa.html"></span></a>
+  <a href="monti.html">3 · Monti Spigoloni <span class="pct gp" data-page="monti.html"></span></a>
+  <a href="isole.html">4 · Isole Brillantine <span class="pct gp" data-page="isole.html"></span></a>
+  <a href="finale.html">5 · Titoli di coda e post-game <span class="pct gp" data-page="finale.html"></span></a>
+  <div class="group">Elenchi</div>
+  <a href="missioni.html">Missioni e richieste <span class="pct gp" data-page="missioni.html"></span></a>
+  <a href="pokedex.html" aria-current="page">Pokédex <span class="pct gp" data-page="pokedex.html"></span></a>
+  <a href="habitatdex.html">Habitatdex <span class="pct gp" data-page="habitatdex.html"></span></a>
+  <a href="mosse.html">Mosse di Ditto <span class="pct gp" data-page="mosse.html"></span></a>
+  <a href="index.html#sources">Fonti</a>
+  <button id="reset" type="button">Azzera le spunte</button>
+  <div class="sync" id="syncStatus"></div>
+  <div class="pnote">Guida amatoriale per uso personale, non ufficiale e non affiliata a Nintendo o The Pokémon Company.</div>
+  <button id="exportBtn" type="button">Scarica una copia dei progressi</button>
+  <label class="imp">Carica una copia<input type="file" id="importFile" accept="application/json,.json"></label>
+</nav>
+<button class="menu-btn" id="menuBtn" type="button">Indice</button>
+<div class="scrim" id="scrim"></div>
+<header class="mbar"><div><b>Pokémon Pokopia</b><span class="zone" id="mbZone">Pokédex</span></div><button id="menuBtn2" type="button">Indice</button></header>
+<main>
+<section id="pokedex">
+  <h2>Pokédex</h2>
+  <p class="lead">I 300 Pokémon del Pokédex base, con l'habitat dove compaiono (con il numero dell'Habitatdex), la specialità, l'ambiente ideale e il sapore preferito. Spunta quelli che hai registrato.</p>
+  <div class="filters">
+    <select id="pdZone" aria-label="Zona"></select>
+    <input id="pdSearch" type="search" placeholder="Cerca Pokémon, habitat o specialità…">
+    <label class="hide"><input type="checkbox" id="pdHide"> nascondi registrati</label>
+  </div>
+  <div class="count" id="pdCount"></div>
+  <div class="tablewrap"><table class="list" id="pdTable">
+    <thead><tr><th></th><th>#</th><th>Pokémon</th><th>Dove trovarlo</th><th>Specialità</th><th>Ambiente</th><th>Sapore</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <div class="note"><b>Come leggere la zona.</b> Le fonti non dicono in che zona compare ogni Pokémon: dipende da dove costruisci l'habitat. Io li ho divisi in base al primo habitat, guardando i blocchi dell'Habitatdex, che seguono le zone (per esempio dal 50 al 97 usano erba alta gialla e Fiori Marini), e i materiali tipici di ogni zona: erba alta verde e fiori di campo nella Landa, gialla e Fiori Marini sulla Costa, rossa, fiori di montagna e muschio sui Monti, rosa e Fiori del Cielo sulle Isole. Gli habitat fatti solo di mobili e oggetti li puoi costruire ovunque, sotto "Ovunque / extra". Alcuni Pokémon compaiono solo a Villabianca, anche se l'habitat si costruisce ovunque: secondo Bulbapedia e WikiDex sono Geodude, Machop, Scizor, Skwovet, Cramorant, Magby, Vikavolt, Rowlet, Koffing, Weezing, Pikachu, Munchlax, Snorlax, Mawile, Tinkatink e le evoluzioni di Eevee. Li trovi sotto "Villabianca". Toccando il nome di un habitat apri la sua foto su WikiDex. Le specialità hanno il nome inglese più una descrizione: in italiano ho trovato confermata solo <i>Coltivazione</i>.</div>
+  <details><summary>Ricompense per il completamento del Pokédex</summary>
+    <p>Ogni tot Pokémon registrati ricevi una ricetta. Le soglie sono: 7, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, poi ogni 10 fino a 300. A 300 ricevi la ricetta del <span class="en">Neo-Dowsing Machine</span>.</p>
+  </details>
+</section>
+
+<nav class="pager" aria-label="Pagine"><a href="missioni.html"><small>← Indietro</small>Missioni e richieste</a><a class="next" href="habitatdex.html"><small>Avanti →</small>Habitatdex</a></nav>
+</main>
+</div>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script src="data.js"></script>
+<script src="lists.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+</script>
+</body>
+</html>

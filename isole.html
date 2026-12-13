@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="theme-color" content="#181c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pokopia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<title>Pokémon Pokopia — Isole Brillantine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav id="nav">
+  <h1>Pokémon Pokopia</h1>
+  <div class="sub">Guida passo per passo</div>
+  <a href="index.html">Home</a>
+  <div class="group">Storia</div>
+  <a href="landa.html">1 · Landa Rinsecchita <span class="pct gp" data-page="landa.html"></span></a>
+  <a href="costa.html">2 · Costa Uggiolina <span class="pct gp" data-page="costa.html"></span></a>
+  <a href="monti.html">3 · Monti Spigoloni <span class="pct gp" data-page="monti.html"></span></a>
+  <a href="isole.html" aria-current="page">4 · Isole Brillantine <span class="pct gp" data-page="isole.html"></span></a>
+  <a href="finale.html">5 · Titoli di coda e post-game <span class="pct gp" data-page="finale.html"></span></a>
+  <div class="group">Elenchi</div>
+  <a href="missioni.html">Missioni e richieste <span class="pct gp" data-page="missioni.html"></span></a>
+  <a href="pokedex.html">Pokédex <span class="pct gp" data-page="pokedex.html"></span></a>
+  <a href="habitatdex.html">Habitatdex <span class="pct gp" data-page="habitatdex.html"></span></a>
+  <a href="mosse.html">Mosse di Ditto <span class="pct gp" data-page="mosse.html"></span></a>
+  <a href="index.html#sources">Fonti</a>
+  <button id="reset" type="button">Azzera le spunte</button>
+  <div class="sync" id="syncStatus"></div>
+  <div class="pnote">Guida amatoriale per uso personale, non ufficiale e non affiliata a Nintendo o The Pokémon Company.</div>
+  <button id="exportBtn" type="button">Scarica una copia dei progressi</button>
+  <label class="imp">Carica una copia<input type="file" id="importFile" accept="application/json,.json"></label>
+</nav>
+<button class="menu-btn" id="menuBtn" type="button">Indice</button>
+<div class="scrim" id="scrim"></div>
+<header class="mbar"><div><b>Pokémon Pokopia</b><span class="zone" id="mbZone">Isole Brillantine</span></div><button id="menuBtn2" type="button">Indice</button></header>
+<main>
+<section id="ss" data-zone="ss">
+  <h2>4 · Isole Brillantine</h2>
+  <p class="lead">L'ultima zona della storia: isole sollevate nel cielo. Obiettivo: ricostruire il grande edificio, l'Edificio brillantino (richiesta <span class="en">Rebuild the Huge Building</span>).</p>
+  <div class="bar"><i></i></div>
+  <ol class="steps">
+    <li><label><input type="checkbox" id="ss1"><span class="t">Per entrare serve il grado <span class="en">Ultra Trainer Rank</span>, che ottieni finendo Landa Rinsecchita, Costa Uggiolina e Monti Spigoloni. Gli ingressi sono tre: il cancello nord della Landa, il parco a ovest della Costa o il lato est dei Monti.</span></label></li>
+    <li><label><input type="checkbox" id="ss2"><span class="t">Segui Tangrowth fino all'ascensore e sali al Pokémon Center. Lì incontri <span class="pk">Rookidee</span>: parla con lui e con Tangrowth.</span></label></li>
+    <li><label><input type="checkbox" id="ss3"><span class="t">Porta il livello di abitabilità a 3. Habitat utili:
+      <br>• <b>Erba alta rosa con albero</b> (Albero Grande + 4 Erba Alta Rosa) → <span class="pk">Sprigatito</span>, che ti dà l'indizio per la versione sull'acqua;
+      <br>• un habitat d'acqua (al livello basso dietro gli alberi, o su per le scale a destra) → <span class="pk">Froakie</span>;
+      <br>• <b>Prato fiorito soffice</b> (4 Fiori del Cielo) → Vulpix; <b>Prato fiorito soffice sull'acqua</b> (+ 2 Acqua) → Dratini.</span></label></li>
+    <li><label><input type="checkbox" id="ss4"><span class="t">Froakie ti dà l'indizio per l'habitat <b>Barca a riva</b> (Canoa + 2 Lenticchie d'Acqua + 2 Acqua, in un punto rialzato). Mangia un'insalata per potenziare Fogliame, prendi le lenticchie e costruiscilo sulla pozza d'acqua in alto. Arriva <span class="pk">Dragonite</span> e ti insegna a planare (<span class="mv"><span class="en">Glide</span></span>).</span></label></li>
+    <li><label><input type="checkbox" id="ss5"><span class="t">Facoltativo ma utile: lasciati cadere vicino alle cascate dietro il Pokémon Center. Lì trovi <span class="pk">Gyarados</span>, che ti insegna <span class="mv">Cascata</span>.</span></label></li>
+    <li><label><input type="checkbox" id="ss6"><span class="t">Plana fino all'isola con la grande pila di rifiuti e sali sulla torre. In cima c'è <span class="pk"><span class="en">Tinkmaster</span></span>, una Tinkaton, che ti chiede 6 di cemento (<span class="en">Concrete</span>).</span></label></li>
+    <li><label><input type="checkbox" id="ss7"><span class="t">Come fare il cemento:
+      <br>• rompi i blocchi sabbiosi sul lato est dell'isola di Tinkmaster (Spaccaroccia o Rotolamento): ottieni calcare (<span class="en">Limestone</span>);
+      <br>• nella stanza dietro la Fornace, a destra del Pokémon Center della prima isola, costruisci 2 Impalcature di Ferro e i Tubi di Ferro;
+      <br>• l'habitat <b>Cantiere con generatore</b> (Fornace + 2 Impalcature di Ferro + Tubi di Ferro) attira <span class="pk">Conkeldurr</span>, che ti dà la ricetta della betoniera (<span class="en">Concrete Mixer</span>, 2 lingotti di ferro). Mettila vicino all'acqua;
+      <br>• metti il calcare nella betoniera e falla lavorare a Conkeldurr. Fanne almeno 6.</span></label></li>
+    <li><label><input type="checkbox" id="ss8"><span class="t">Consegna il cemento a Tinkmaster. Con 1 lingotto di ferro in più ti fa i <span class="en">Tinkagears</span> e, alla base della torre, ti insegna la ricetta della piattaforma mobile (<span class="en">Lift Platform</span>). Costruiscila al banchetto lì vicino, allineala con l'altra isola e passa. Poi torna da Tangrowth.</span></label></li>
+    <li><label><input type="checkbox" id="ss9"><span class="t">Con il livello di abitabilità 3 la storia va avanti e parte anche la missione per ricostruire il Pokémon Center.</span></label></li>
+    <li><label><input type="checkbox" id="ss10"><span class="t">Tinkmaster propone di andare a nord, al grattacielo. La strada è crollata: costruisci un sentiero o usa una piattaforma mobile.</span></label></li>
+  </ol>
+
+  <h3>L'Edificio brillantino, piano per piano</h3>
+  <div class="note warn">Ogni piano richiede <b>un'ora reale</b> di lavori. Conviene consegnare i materiali e poi fare altro nel frattempo.</div>
+  <table>
+    <thead><tr><th>Piano</th><th>Materiali</th><th>Pokémon</th></tr></thead>
+    <tbody>
+      <tr><td><b>2°</b></td><td>25 cemento · 10 vetro · 5 <span class="en">Pokémetal</span> · 10 lingotti di ferro</td><td>Tinkmaster + 5 a caso</td></tr>
+      <tr><td><b>3°</b></td><td>25 cemento · 10 vetro · 10 pietre luminose (<span class="en">Glowing Stone</span>) · 15 lingotti di rame</td><td>Tinkmaster, Chef Dente + 6 a caso</td></tr>
+      <tr><td><b>4°</b></td><td>40 cemento · 15 vetro · 10 carta · 10 mattoni · 20 legname (<span class="en">Lumber</span>)</td><td>Tinkmaster, Chef Dente, Peakychu + 5 a caso</td></tr>
+    </tbody>
+  </table>
+  <details><summary>Dove trovare i materiali</summary>
+    <p><b>Vetro</b>: dalle finestre, oppure fondendo cenere vulcanica con un Pokémon con specialità fuoco (<span class="en">Burn</span>).<br>
+    <b><span class="en">Pokémetal</span></b>: con la missione di Gardevoir, sull'isola a est dell'edificio.<br>
+    <b>Pietre luminose</b>: in una grotta dentro il vulcano dei Monti Spigoloni. Spingi con Forza i blocchi a sinistra del sentiero di lava, poi rompi i blocchi neri e quelli arcobaleno.<br>
+    <b>Legname</b>: Rookidee trasforma i tronchetti in legname.<br>
+    <b>Mattoni</b>: Combusken o Vulpix trasformano l'argilla in mattoni.<br>
+    <b>Carta</b>: costruisci l'habitat <b>Programma di apprendimento del professore</b> (Lavagna + un Tavolo qualsiasi + Cavi Aggrovigliati + Laptop, tutti presi sull'isola a est dell'edificio). Arriva Metang, che ricicla la carta straccia.<br>
+    <b>Chef Dente</b> viene dai Monti Spigoloni, <b>Peakychu</b> dalla Costa Uggiolina.<br>
+    <span class="it">Facoltativo: sotto l'edificio, Poliwrath e Alakazam ti danno la ricetta dell'ascensore (<span class="en">Elevator Platform</span>).</span></p>
+  </details>
+  <ol class="steps">
+    <li><label><input type="checkbox" id="ss11"><span class="t">2° piano consegnato e completato.</span></label></li>
+    <li><label><input type="checkbox" id="ss12"><span class="t">3° piano consegnato e completato.</span></label></li>
+    <li><label><input type="checkbox" id="ss13"><span class="t">4° piano consegnato e completato.</span></label></li>
+    <li><label><input type="checkbox" id="ss14"><span class="t">Prendi l'ascensore fino al tetto, esamina la Master Ball e incontri <span class="pk">Mewtwo</span>. Torna giù e chiudi la richiesta di Tinkmaster. <b>Isole Brillantine completate.</b></span></label></li>
+  </ol>
+</section>
+
+<nav class="pager" aria-label="Pagine"><a href="monti.html"><small>← Indietro</small>3 · Monti Spigoloni</a><a class="next" href="finale.html"><small>Avanti →</small>5 · Titoli di coda e post-game</a></nav>
+</main>
+</div>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+</script>
+</body>
+</html>

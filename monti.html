@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="theme-color" content="#181c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pokopia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<title>Pokémon Pokopia — Monti Spigoloni</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav id="nav">
+  <h1>Pokémon Pokopia</h1>
+  <div class="sub">Guida passo per passo</div>
+  <a href="index.html">Home</a>
+  <div class="group">Storia</div>
+  <a href="landa.html">1 · Landa Rinsecchita <span class="pct gp" data-page="landa.html"></span></a>
+  <a href="costa.html">2 · Costa Uggiolina <span class="pct gp" data-page="costa.html"></span></a>
+  <a href="monti.html" aria-current="page">3 · Monti Spigoloni <span class="pct gp" data-page="monti.html"></span></a>
+  <a href="isole.html">4 · Isole Brillantine <span class="pct gp" data-page="isole.html"></span></a>
+  <a href="finale.html">5 · Titoli di coda e post-game <span class="pct gp" data-page="finale.html"></span></a>
+  <div class="group">Elenchi</div>
+  <a href="missioni.html">Missioni e richieste <span class="pct gp" data-page="missioni.html"></span></a>
+  <a href="pokedex.html">Pokédex <span class="pct gp" data-page="pokedex.html"></span></a>
+  <a href="habitatdex.html">Habitatdex <span class="pct gp" data-page="habitatdex.html"></span></a>
+  <a href="mosse.html">Mosse di Ditto <span class="pct gp" data-page="mosse.html"></span></a>
+  <a href="index.html#sources">Fonti</a>
+  <button id="reset" type="button">Azzera le spunte</button>
+  <div class="sync" id="syncStatus"></div>
+  <div class="pnote">Guida amatoriale per uso personale, non ufficiale e non affiliata a Nintendo o The Pokémon Company.</div>
+  <button id="exportBtn" type="button">Scarica una copia dei progressi</button>
+  <label class="imp">Carica una copia<input type="file" id="importFile" accept="application/json,.json"></label>
+</nav>
+<button class="menu-btn" id="menuBtn" type="button">Indice</button>
+<div class="scrim" id="scrim"></div>
+<header class="mbar"><div><b>Pokémon Pokopia</b><span class="zone" id="mbZone">Monti Spigoloni</span></div><button id="menuBtn2" type="button">Indice</button></header>
+<main>
+<section id="rr" data-zone="rr">
+  <h2>3 · Monti Spigoloni</h2>
+  <p class="lead">Montagne, miniere e un vulcano. Obiettivo: organizzare una festa (richiesta <span class="en">Time to Party!</span>).</p>
+  <div class="bar"><i></i></div>
+  <ol class="steps">
+    <li><label><input type="checkbox" id="rr1"><span class="t">Entra dal cancello ovest, in fondo alla grotta dove hai liberato Onix (prima devi aver finito la storia della Landa Rinsecchita).</span></label></li>
+    <li><label><input type="checkbox" id="rr2"><span class="t">Segui Tangrowth fino alle macerie. Prima richiesta: l'habitat <b>Erba alta rossa</b> (4 Erba Alta Rossa), che attira <span class="pk">Scorbunny</span>. Scorbunny ti manda da Machoke.</span></label></li>
+    <li><label><input type="checkbox" id="rr3"><span class="t"><span class="pk">Machoke</span>: costruisci l'habitat <b>Punto allenamenti nell'erba</b> (2 Sacchi da Allenamento + 4 Erba Alta Rossa). I sacchi sono nell'area recintata vicino al banchetto da lavoro, di fronte al Pokémon Center. Dagli 5 pietre e ti insegna <span class="mv">Forza</span>. Spingi il computer sulla presa di corrente a sinistra delle macerie: così si sbloccherà anche la ricostruzione del Pokémon Center.</span></label></li>
+    <li><label><input type="checkbox" id="rr4"><span class="t">Cerca il barile appeso vicino al banchetto di Tangrowth: dentro c'è lo chef. Crea l'habitat <b>Erba alta, masso e albero a punta</b> (Albero Appuntito + Masso + 4 Erba Alta Rossa): sposta con Forza un masso accanto all'albero e strappa l'erba alta. Arriva <span class="pk">Dartrix</span>.</span></label></li>
+    <li><label><input type="checkbox" id="rr5"><span class="t"><b>Insalata (Dartrix).</b> Costruisci un trespolo (<span class="en">Perch</span>: 2 tronchetti + 1 foglia) accanto alla casa di Dartrix, che ti insegna il tagliere (<span class="en">Cutting Board</span>). Prepara un'insalata semplice (2 foglie) e mangiala: Fogliame si potenzia.</span></label></li>
+    <li><label><input type="checkbox" id="rr6"><span class="t"><b>Pane (Torkoal).</b> Con Fogliame potenziato stacchi il muschio, con Spaccaroccia apri il muro bloccato lungo i binari: arrivi alla grotta delle terme. L'habitat <b>Terme naturali</b> (4 Muschio + 2 Acqua Termale) attira <span class="pk">Torkoal</span>. Portalo al Pokémon Center usando le scale e ti insegna il forno per il pane (<span class="en">Bread Oven</span>: 4 cenere vulcanica, 2 pietre, 2 tronchetti). Fai il pane con il grano e mangialo: Taglio si potenzia.</span></label></li>
+    <li><label><input type="checkbox" id="rr7"><span class="t"><b>Hamburger.</b> Con Taglio potenziato spezzi le catene del barile: dentro c'è <span class="pk"><span class="en">Chef Dente</span></span>, un Greedent. Tangrowth ti dà la ricetta della padella (<span class="en">Frying Pan</span>). Seguendo la richiesta di Machoke arrivi a una grotta con una fornace dietro una grata (passa con Taglio). L'habitat <b>Sito di scavo e fusione</b> (Carriola + Fornace di Fusione + Attrezzi da Scavo) attira <span class="pk">Magmar</span>. Fondi il rame per avere lingotti di rame, costruisci la padella e cucina l'<span class="en">Hamburger Steak</span> con i fagioli: mangiandolo potenzi Spaccaroccia.</span></label></li>
+    <li><label><input type="checkbox" id="rr8"><span class="t"><b>Rotolamento.</b> Machoke vuole un compagno di allenamento. Nella grotta delle terme costruisci l'habitat <b>Masso con muschio</b> (4 Muschio + Masso Muschioso): arriva <span class="pk">Graveler</span> e ottieni <span class="mv">Rotolamento</span>. Torna da Machoke e poi da Graveler per chiudere la richiesta.</span></label></li>
+    <li><label><input type="checkbox" id="rr9"><span class="t">Arriva al livello di abitabilità 3. Scorbunny ti parla di un rumore in una grotta bloccata: entra con Rotolamento. Il lettore CD che trovi è <span class="pk">DJ Rotom</span>. Riferisci a Scorbunny e DJ Rotom ti dà la missione <span class="en">Time to Party!</span> <span class="it">(Facoltativo: Dartrix ti insegna la zuppa semplice, che potenzia Pistolacqua.)</span></span></label></li>
+    <li><label><input type="checkbox" id="rr10"><span class="t">Chef Dente ti dà una pentola per la festa (<span class="en">Party Cooking Pot</span>). Togli la cenere vulcanica con Rotolamento e mettila sulla terra.</span></label></li>
+    <li><label><input type="checkbox" id="rr11"><span class="t">Porta l'umore della zona a 100:
+      <br>• un CD per DJ Rotom (si trova nei blocchi luminosi);
+      <br>• un grande reperto (<span class="en">Large Relic</span>, sempre dai blocchi luminosi), fatto valutare a Tangrowth e poi esposto;
+      <br>• 4 Lenticchie d'Acqua strappate dall'acqua con Fogliame, per attirare Ludicolo;
+      <br>• arredi decorativi (palloncini, microfono, casse, palco…), alcuni in vendita al Pokémon Center;
+      <br>• 5 vassoi per la festa (<span class="en">Party Platter</span>) fatti con lingotti di ferro. Il minerale di ferro viene dai blocchi a macchie grigie nel vulcano, e per romperli serve l'Hamburger Steak.</span></label></li>
+    <li><label><input type="checkbox" id="rr12"><span class="t"><b>Curry della festa:</b> servono Chef Dente più altri 4 Pokémon, 15 Baccamela, 15 grano, 15 fagioli e 5 miele. Metti tutto nella pentola: la cottura dura circa 5 minuti.</span></label></li>
+    <li><label><input type="checkbox" id="rr13"><span class="t">Parla con Tangrowth: in cima al vulcano compare <span class="pk">Volcanion</span>. Sali a parlarci, poi torna giù. <b>Monti Spigoloni completati.</b></span></label></li>
+  </ol>
+  <div class="note">Se più avanti organizzi un'altra festa qui, puoi invitare Volcanion a vivere nel tuo paese.</div>
+</section>
+
+<nav class="pager" aria-label="Pagine"><a href="costa.html"><small>← Indietro</small>2 · Costa Uggiolina</a><a class="next" href="isole.html"><small>Avanti →</small>4 · Isole Brillantine</a></nav>
+</main>
+</div>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+</script>
+</body>
+</html>

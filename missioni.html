@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="theme-color" content="#181c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pokopia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<title>Pokémon Pokopia — Missioni e richieste</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav id="nav">
+  <h1>Pokémon Pokopia</h1>
+  <div class="sub">Guida passo per passo</div>
+  <a href="index.html">Home</a>
+  <div class="group">Storia</div>
+  <a href="landa.html">1 · Landa Rinsecchita <span class="pct gp" data-page="landa.html"></span></a>
+  <a href="costa.html">2 · Costa Uggiolina <span class="pct gp" data-page="costa.html"></span></a>
+  <a href="monti.html">3 · Monti Spigoloni <span class="pct gp" data-page="monti.html"></span></a>
+  <a href="isole.html">4 · Isole Brillantine <span class="pct gp" data-page="isole.html"></span></a>
+  <a href="finale.html">5 · Titoli di coda e post-game <span class="pct gp" data-page="finale.html"></span></a>
+  <div class="group">Elenchi</div>
+  <a href="missioni.html" aria-current="page">Missioni e richieste <span class="pct gp" data-page="missioni.html"></span></a>
+  <a href="pokedex.html">Pokédex <span class="pct gp" data-page="pokedex.html"></span></a>
+  <a href="habitatdex.html">Habitatdex <span class="pct gp" data-page="habitatdex.html"></span></a>
+  <a href="mosse.html">Mosse di Ditto <span class="pct gp" data-page="mosse.html"></span></a>
+  <a href="index.html#sources">Fonti</a>
+  <button id="reset" type="button">Azzera le spunte</button>
+  <div class="sync" id="syncStatus"></div>
+  <div class="pnote">Guida amatoriale per uso personale, non ufficiale e non affiliata a Nintendo o The Pokémon Company.</div>
+  <button id="exportBtn" type="button">Scarica una copia dei progressi</button>
+  <label class="imp">Carica una copia<input type="file" id="importFile" accept="application/json,.json"></label>
+</nav>
+<button class="menu-btn" id="menuBtn" type="button">Indice</button>
+<div class="scrim" id="scrim"></div>
+<header class="mbar"><div><b>Pokémon Pokopia</b><span class="zone" id="mbZone">Missioni e richieste</span></div><button id="menuBtn2" type="button">Indice</button></header>
+<main>
+<section id="main-missions">
+  <h2>Missioni principali</h2>
+  <p class="lead">Sono le richieste importanti (<span class="en">Important</span>), quelle che fanno andare avanti la storia, zona per zona. I titoli sono in inglese perché non ho trovato quelli italiani; la descrizione è tradotta.</p>
+  <div id="mm"></div>
+</section>
+
+<section id="requests">
+  <h2>Richieste</h2>
+  <p class="lead">Tutte le richieste dei Pokémon (i fumetti gialli), divise per zona. Spunta quelle fatte.</p>
+  <div class="filters">
+    <select id="rqZone" aria-label="Zona"></select>
+    <select id="rqType" aria-label="Tipo">
+      <option value="">Tutti i tipi</option>
+      <option>Importante</option><option>Storia</option><option>Habitat</option><option>Oggetto</option><option>Azione</option>
+    </select>
+    <input id="rqSearch" type="search" placeholder="Cerca Pokémon o parola…">
+    <label class="hide"><input type="checkbox" id="rqHide"> nascondi fatte</label>
+  </div>
+  <div class="count" id="rqCount"></div>
+  <div class="tablewrap"><table class="list" id="rqTable">
+    <thead><tr><th></th><th>Zona</th><th>Tipo</th><th>Chi la chiede</th><th>Richiesta</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <div class="note"><b>Tipi di richiesta</b> (in gioco hanno colori diversi): <b>Storia</b> rosa, <b>Habitat</b> verde, <b>Oggetto</b> giallo, <b>Azione</b> blu. Le <b>Importanti</b> sono le missioni principali. Le richieste della zona sottomarina (DLC) e degli eventi a tempo non sono incluse.</div>
+</section>
+
+<section id="pc">
+  <h2>Missioni del computer</h2>
+  <p class="lead">Le sfide che trovi nell'app Poké Life, sul computer di ogni Pokémon Center. Sono il modo principale per guadagnare monete.</p>
+  <ul class="plain">
+    <li><b>Due tipi:</b> le sfide normali, sempre disponibili, e quelle giornaliere, più facili.</li>
+    <li><b>Reset:</b> le giornaliere si rinnovano ogni giorno alle <b>5:00</b>, quando finisce la notte del gioco.</li>
+    <li><b>Le monete vanno ritirate a mano:</b> quando completi una sfida devi tornare al computer a prenderle.</li>
+    <li><b>Più sfide insieme:</b> una stessa attività (creare un habitat, raccogliere materiali, fare una richiesta) può contare per più sfide contemporaneamente.</li>
+    <li><b>Livello di abitabilità:</b> più è alto in una zona, più sfide (e oggetti nel negozio) si sbloccano lì.</li>
+    <li><b>Prime sfide della Landa:</b> trovare 6 Pokémon nuovi, bagnare 5 alberi, raccogliere 10 bastoni robusti.</li>
+    <li><b>Raccolta di timbri</b> (<span class="en">Stamp Rally</span>): un'altra fonte di monete, sempre dal computer.</li>
+  </ul>
+  <div class="note warn">Un elenco completo delle sfide non c'è su nessuno dei siti che uso (Bulbapedia, Nintendo Life, Game8, Multiplayer.it). Le giornaliere comunque cambiano ogni giorno.</div>
+</section>
+
+<nav class="pager" aria-label="Pagine"><a href="finale.html"><small>← Indietro</small>5 · Titoli di coda e post-game</a><a class="next" href="pokedex.html"><small>Avanti →</small>Pokédex</a></nav>
+</main>
+</div>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script src="data.js"></script>
+<script src="lists.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+</script>
+</body>
+</html>

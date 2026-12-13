@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="theme-color" content="#181c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pokopia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<title>Pokémon Pokopia — Costa Uggiolina</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav id="nav">
+  <h1>Pokémon Pokopia</h1>
+  <div class="sub">Guida passo per passo</div>
+  <a href="index.html">Home</a>
+  <div class="group">Storia</div>
+  <a href="landa.html">1 · Landa Rinsecchita <span class="pct gp" data-page="landa.html"></span></a>
+  <a href="costa.html" aria-current="page">2 · Costa Uggiolina <span class="pct gp" data-page="costa.html"></span></a>
+  <a href="monti.html">3 · Monti Spigoloni <span class="pct gp" data-page="monti.html"></span></a>
+  <a href="isole.html">4 · Isole Brillantine <span class="pct gp" data-page="isole.html"></span></a>
+  <a href="finale.html">5 · Titoli di coda e post-game <span class="pct gp" data-page="finale.html"></span></a>
+  <div class="group">Elenchi</div>
+  <a href="missioni.html">Missioni e richieste <span class="pct gp" data-page="missioni.html"></span></a>
+  <a href="pokedex.html">Pokédex <span class="pct gp" data-page="pokedex.html"></span></a>
+  <a href="habitatdex.html">Habitatdex <span class="pct gp" data-page="habitatdex.html"></span></a>
+  <a href="mosse.html">Mosse di Ditto <span class="pct gp" data-page="mosse.html"></span></a>
+  <a href="index.html#sources">Fonti</a>
+  <button id="reset" type="button">Azzera le spunte</button>
+  <div class="sync" id="syncStatus"></div>
+  <div class="pnote">Guida amatoriale per uso personale, non ufficiale e non affiliata a Nintendo o The Pokémon Company.</div>
+  <button id="exportBtn" type="button">Scarica una copia dei progressi</button>
+  <label class="imp">Carica una copia<input type="file" id="importFile" accept="application/json,.json"></label>
+</nav>
+<button class="menu-btn" id="menuBtn" type="button">Indice</button>
+<div class="scrim" id="scrim"></div>
+<header class="mbar"><div><b>Pokémon Pokopia</b><span class="zone" id="mbZone">Costa Uggiolina</span></div><button id="menuBtn2" type="button">Indice</button></header>
+<main>
+<section id="bb" data-zone="bb">
+  <h2>2 · Costa Uggiolina</h2>
+  <p class="lead">Una zona costiera immersa nel buio. Obiettivo: riportare la luce e svegliare Mosslax (richiesta <span class="en">Brighten Things Up</span>).</p>
+  <div class="bar"><i></i></div>
+  <ol class="steps">
+    <li><label><input type="checkbox" id="bb1"><span class="t">Esci dal cancello est della Landa Rinsecchita e segui Tangrowth.</span></label></li>
+    <li><label><input type="checkbox" id="bb2"><span class="t">Il Pokémon Center è allagato. Costruisci un ponte per raggiungerlo, poi chiudi i varchi nella cascata dietro l'edificio. Esaminalo per avviare la missione di ricostruzione.</span></label></li>
+    <li><label><input type="checkbox" id="bb3"><span class="t"><span class="pk">Meowth</span>: blocca l'acqua che gli entra in casa. Poi fai amicizia con almeno altri due Pokémon. Habitat utili: <b>Punto di lavorazione a maglia</b> (una Sedia e un Tavolo qualsiasi + Kit da Maglia), <b>Angolo tropicale</b> (Grande Palma + 4 Fiori Marini) ed erba strappata a gruppi di 4. Dopo Meowth ti chiede 2 lampade a fungo (<span class="en">Mushroom Lamp</span>).</span></label></li>
+    <li><label><input type="checkbox" id="bb4"><span class="t">Crea l'habitat <b>Erba alta gialla sull'acqua</b> (4 Erba Alta Gialla + 2 Acqua) e arriva <span class="pk">Piplup</span>. Ti fa vedere come togliere il fango: prima le bolle, poi un lavaggio con Pistolacqua.</span></label></li>
+    <li><label><input type="checkbox" id="bb5"><span class="t">Con l'habitat <b>Merenda per Pokémon alati</b> (Casetta per Uccelli in Legno + un Tavolo qualsiasi + Poké-Golosità) attiri <span class="pk">Torchic</span>. Dagli dell'argilla perché faccia mattoni, costruisci una fioriera (<span class="en">Planter</span>), riempila di fiori e mettila in casa di Meowth.</span></label></li>
+    <li><label><input type="checkbox" id="bb6"><span class="t">La tua tana qui: prendi una <span class="en">Sand Den</span> al Pokémon Center e falla costruire a due Pokémon con specialità costruzione (per esempio Makuhita, Hariyama, Farfetch'd o Gurdurr). Poi bandiera e mobili, come per la prima casa.</span></label></li>
+    <li><label><input type="checkbox" id="bb7"><span class="t"><span class="pk">Trubbish</span>: metti gli oggetti che ti chiede accanto alla fontana centrale. Dai rifiuti non combustibili ricava minerale di ferro, che ti serve per costruire una doccia (<span class="en">Shower</span>) per l'edificio sulla spiaggia.</span></label></li>
+    <li><label><input type="checkbox" id="bb8"><span class="t">Richiesta di Piplup per nuotare: costruisci l'habitat <b>Costa tropicale</b> (Grande Palma + 4 Siepi + 2 Acqua Marina). Pulisci dal fango <span class="pk">Lapras</span> e ottieni la trasformazione <span class="mv">Surf</span>.</span></label></li>
+    <li><label><input type="checkbox" id="bb9"><span class="t">Costruisci l'habitat di <span class="pk">Pawmi</span> e portalo al lampione vicino al Pokémon Center: con la sua specialità elettrica (<span class="en">Generate</span>) lo accende.</span></label></li>
+    <li><label><input type="checkbox" id="bb10"><span class="t">Ripara i ponti distrutti per Trubbish. Vai sulla spiaggia di fronte al paese, poi a sinistra su per la scogliera fino alle rocce crepate. Rompile con Spaccaroccia e trovi <span class="pk">Mosslax</span> addormentato. <span class="it">Extra: Smearguru, sotto un gazebo sulla spiaggia più a nord, ti insegna a dipingere e personalizzare.</span></span></label></li>
+    <li><label><input type="checkbox" id="bb11"><span class="t">Accompagna Tangrowth da Mosslax, poi accendi tre lampioni con Pawmi (vanno bene anche Pawmo o Mareep). Torchic ti suggerisce un habitat di fuoco.</span></label></li>
+    <li><label><input type="checkbox" id="bb12"><span class="t"><span class="pk">Peakychu</span> è finito su un isolotto e non riesce più a produrre elettricità. Nella grotta ti dà la ricetta della lampada a conchiglia (<span class="en">Shell Lamp</span>): appendila alla parete e falla accendere da un Pokémon elettrico.</span></label></li>
+    <li><label><input type="checkbox" id="bb13"><span class="t">Rete elettrica: al mulino sul mare impari a usare generatori e pali della luce (<span class="en">Generator</span>, <span class="en">Utility Pole</span>). Collega i pali alla stazione di ricarica centrale, poi completa la catena: una Fornace a sud-ovest, una ruota ad acqua (Piplup), l'edificio sulla collina (Trubbish) e una seconda ruota ad acqua dietro la scogliera, che raggiungi rompendo le rocce sul lato est.</span></label></li>
+    <li><label><input type="checkbox" id="bb14"><span class="t">Quando tutte e cinque le stazioni di ricarica sono alimentate, parla con Peakychu: la luce torna, Mosslax fiorisce e compare <span class="pk">Raikou</span>. Parla con Raikou. <b>Costa Uggiolina completata.</b></span></label></li>
+  </ol>
+  <div class="note">Dopo la storia vale la pena tornare ogni tanto: Manaphy, su un'isola nell'oceano, ti insegna <span class="mv">Sub</span> (vedi il post-game).</div>
+  <details class="pg">
+    <summary>Guida dettagliata della Costa Uggiolina — da PokopiaGuide.com (tradotta)</summary>
+    <p class="pg-cred">Testo di <a href="https://pokopiaguide.com/guides/story-donyori" target="_blank" rel="noopener">PokopiaGuide.com — Bleak Beach Town Walkthrough</a> (<a href="https://pokopiaguide.com/" target="_blank" rel="noopener">pokopiaguide.com</a>), tradotto in italiano con il loro permesso, per uso personale. Dove loro usano nomi non ufficiali ho messo quelli italiani del gioco: «Usu-chu» è Peakychu e lo «Snorlax» nella grotta è Mosslax.</p>
+    <p class="pg-warn">Nella loro presentazione la pagina parla di Magnetascesa, Vaporeon, Spiritomb, tempeste di sabbia e Suicune. Il testo della guida però non ne parla e finisce con Raikou, come Nintendo Life e Bulbapedia: quella presentazione sembra sbagliata.</p>
+
+    <h4>Attraversa il cancello a est della Landa Rinsecchita</h4>
+    <p>Vai alla Costa Uggiolina dal cancello d'area sul lato est della Landa Rinsecchita. Per passare devi aver completato la Landa Rinsecchita e aver raggiunto il grado <span class="en">Super Trainer</span>.</p>
+    <h4>Evento al ponte rotto più avanti</h4>
+    <p>Arrivato alla Costa Uggiolina, segui il sentiero: al ponte rotto parte una conversazione con Tangrowth.</p>
+    <h4>Ricollega il ponte rotto piazzando blocchi</h4>
+    <p>Metti dei blocchi nei buchi del ponte per ricollegarlo. Va bene qualsiasi tipo di blocco, e anche se non ne hai puoi usare la sabbia di mare che trovi vicino al ponte.</p>
+    <h4>Evento al Pokémon Center a sinistra dopo il ponte</h4>
+    <p>Al Pokémon Center distrutto, a sinistra dopo il ponte, parte un evento. Va avanti dopo che hai parlato con Tangrowth e controllato il computer.</p>
+    <h4>Piazza blocchi per fermare l'acqua</h4>
+    <p>Per fermare l'acqua che scorre verso il Pokémon Center, sali nella parte alta e metti un blocco nel flusso d'acqua proprio sopra il Pokémon Center: così lo sbarri.</p>
+    <h4>Parla con Meowth e seguilo</h4>
+    <p>Dopo aver parlato con Tangrowth, parla con il Meowth lì vicino. Finita la conversazione, Meowth si incammina: seguilo per andare avanti.</p>
+    <h4>Sbarra l'acqua dietro la casa di Meowth</h4>
+    <p>Vai dietro la casa di Meowth, distruggi i detriti di legno con Taglio e metti un blocco per sbarrare l'acqua. Fermando l'acqua torna l'habitat del giaciglio (<span class="en">Resting spot</span>).</p>
+    <h4>Crea nuovi habitat e scopri 2 Pokémon</h4>
+    <p>Consulta l'Habitatdex dal menu, crea nuovi habitat e scopri 2 Pokémon che non hai ancora incontrato. Trovarli fa andare avanti la storia. La guida originale mostra qui alcuni habitat consigliati perché facili da creare.</p>
+    <h4>Parla con Meowth e accetta la richiesta</h4>
+    <p>Meowth ti chiede di portargli due lampade a fungo. Le lampade a fungo si costruiscono con i funghi luminosi che trovi nelle grotte.</p>
+    <h4>Vai nella grotta e prendi i funghi luminosi</h4>
+    <p>I funghi luminosi per la lampada sono dentro la grotta. Torna al primo ponte e prosegui verso nord-est: li vedi anche da lontano.</p>
+    <h4>Metti la lampada a fungo nella stanza di Meowth</h4>
+    <p>Quando hai trasformato i funghi luminosi in due lampade a fungo, mettile nella stanza di Meowth. Va bene qualsiasi punto della stanza.</p>
+    <h4>Riparla con Meowth e accetta la richiesta</h4>
+    <p>Meowth non riesce a pulire il fango davanti a casa. Parlagli e accetta la richiesta.</p>
+    <h4>Crea un habitat e fai amicizia con Piplup</h4>
+    <p>Per fare amicizia con Piplup crea l'habitat <b>Erba alta gialla sull'acqua</b>: quattro zolle d'erba vicino all'acqua.</p>
+    <h4>Porta Piplup al fango e lavalo via</h4>
+    <p>Quando sei amico di Piplup, portalo al fango davanti alla casa di Meowth. Dopo che Piplup ha coperto il fango di bolle, lavalo via con Pistolacqua e la richiesta è completata.</p>
+    <h4>Ricevi una richiesta da Tangrowth</h4>
+    <p>Tangrowth ti chiede di costruire una casa e di prepararci tre mobili. Compra un kit della stanza di sabbia (<span class="en">Sand Room Kit</span>) al negozio e costruisci la casa dove vuoi.</p>
+    <h4>Raccogli materiali e Pokémon per costruire la casa</h4>
+    <p>Puoi iniziare la costruzione quando hai i materiali e due Pokémon. Quando è finita, pianta la bandiera di Ditto e metti tre mobili.</p>
+    <p><b>Per il posto del Pokémon costruttore conviene Makuhita</b>, perché il suo habitat è facile: fai crescere quattro zolle d'erba vicino a un albero grande per creare l'habitat dell'erba alta gialla all'ombra.</p>
+    <h4>Riferisci a Tangrowth</h4>
+    <p>Quando hai costruito la casa e messo i 3 mobili, torna da Tangrowth per completare la richiesta.</p>
+    <h4>Ricevi una richiesta da Meowth</h4>
+    <p>Vai a casa di Meowth e parlagli: ti chiede di mettere una fioriera fatta di mattoni.</p>
+    <h4>Crea un habitat e fai amicizia con Torchic</h4>
+    <p>Per fare i mattoni crea l'habitat di Torchic e fai amicizia con lui. I materiali per l'habitat sono davanti a casa di Meowth.</p>
+    <h4>Fai fare i mattoni a Torchic</h4>
+    <p>Proprio dietro l'habitat di Torchic trovi l'argilla, il materiale dei mattoni. Rompi i blocchi per prenderla e dalla a Torchic perché la lavori.</p>
+    <h4>Costruisci una fioriera</h4>
+    <p>Quando Torchic ti dà i mattoni, costruisci una fioriera al banchetto da lavoro.</p>
+    <h4>Mettila vicino all'habitat di Meowth</h4>
+    <p>Metti la fioriera che hai fatto vicino all'habitat di Meowth.</p>
+    <h4>Pianta i fiori nella fioriera</h4>
+    <p>Accanto alla casa di Meowth ci sono dei fiori: raccoglili con Aratro e piantali nella fioriera. Con Aratro raccogli i fiori premendo ZR, poi ti sposti sulla fioriera e premi A per piantarli.</p>
+    <h4>Ricevi una richiesta da Piplup</h4>
+    <p>Accetta la richiesta di Piplup, che è con il Professor Tangrowth: ti chiede di costruire una doccia.</p>
+    <h4>Crea un habitat e fai amicizia con Trubbish</h4>
+    <p>Per fare amicizia con Trubbish, raccogli 3 rifiuti non combustibili sparsi per la zona. Usane uno per costruire un sacco della spazzatura e tieni gli altri due da dare a Trubbish. Mettendo il sacco vicino al cestino accanto al Pokémon Center crei l'habitat del punto di raccolta rifiuti.</p>
+    <h4>Dai i rifiuti non combustibili a Trubbish</h4>
+    <p>Dai a Trubbish i rifiuti non combustibili rimasti e fatti dare il ferro.</p>
+    <h4>Costruisci una doccia e mettila nell'habitat di Piplup</h4>
+    <p>Costruisci una doccia con il ferro che ti ha dato Trubbish. Ti dicono di metterla "in un bel posto", ma va bene vicino all'habitat di Piplup.</p>
+    <p><b>Le docce vanno attaccate a un muro.</b> Se dove vuoi metterla non c'è un muro, piazza un blocco singolo e attaccala lì.</p>
+    <h4>Riferisci a Piplup</h4>
+    <p>Dopo aver montato la doccia, parla con Piplup per completare la richiesta.</p>
+    <h4>Ricevi una richiesta da Tangrowth</h4>
+    <p>Accetta la richiesta di Tangrowth, davanti al Pokémon Center. Devi arrivare al livello di abitabilità 3, ma ci arrivi completando tutte le richieste successive.</p>
+    <h4>Ricevi una richiesta da Trubbish</h4>
+    <p>Ascolta anche la richiesta del Trubbish vicino a Tangrowth: ti chiede di accendere i lampioni, quindi devi portare un Pawmi, che sa generare elettricità.</p>
+    <h4>Crea un habitat e fai amicizia con Pawmi</h4>
+    <p>Sull'isolotto a sinistra guardando il Pokémon Center trovi i fiori per l'habitat di Pawmi. Raccoglili con Aratro e mettine quattro nello stesso punto per creare l'habitat.</p>
+    <h4>Porta Pawmi davanti al Pokémon Center</h4>
+    <p>Porta Pawmi davanti al Pokémon Center e fagli accendere i lampioni. La richiesta di Trubbish è completata: poi parla con Pawmi e ascolta la sua.</p>
+    <h4>Ferma la perdita d'acqua al centro della mappa</h4>
+    <p>Per la richiesta di Pawmi serve Mareep. Il suo habitat è sommerso nella zona allagata al centro della mappa: ferma la perdita con dei blocchi per far tornare l'habitat.</p>
+    <h4>Parla con il Mareep comparso dall'habitat</h4>
+    <p>Fai amicizia con il Mareep che esce dall'habitat, poi riparlagli per ricevere il Fluff (la guida lo chiama prima "cotone" e poi "lana").</p>
+    <h4>Riferisci a Pawmi</h4>
+    <p>Dai a Pawmi il Fluff che ti ha dato Mareep per completare la sua richiesta.</p>
+    <h4>Ricevi una richiesta da Piplup</h4>
+    <p>Parlando con Piplup ricevi la richiesta di andare a nuotare insieme.</p>
+    <h4>Crea un habitat e fai amicizia con Lapras</h4>
+    <p>Per nuotare con Piplup fai amicizia con Lapras. Il suo habitat si crea in riva al mare con quattro siepi e un albero grande. <span class="pg-note">Nota: per Multiplayer.it e Bulbapedia l'habitat Costa tropicale richiede una <b>Grande Palma</b> (non un albero qualsiasi), 4 siepi e 2 Acqua Marina.</span></p>
+    <p><b>Semi di siepe vicino al Pokémon Center.</b> Le siepi per l'habitat di Lapras si ottengono facendo crescere i semi di siepe sani che trovi vicino al Pokémon Center: sono dentro una Poké Ball in una casa distrutta in fondo al sentiero dietro il Pokémon Center.</p>
+    <h4>Lava via il fango per la richiesta di Lapras</h4>
+    <p>Dopo che sei diventato amico di Lapras, ti chiede di lavare via 80 chiazze di fango nella mappa. Puliscile collaborando con Piplup, come prima.</p>
+    <h4>Impara Surf da Lapras</h4>
+    <p>Completata la richiesta di Lapras, puoi trasformarti in Lapras e usare Surf. In acqua premi R per trasformarti e muoverti sull'acqua finché hai PP.</p>
+    <h4>Parla con Piplup e nuotate insieme in mare</h4>
+    <p>Parla con Piplup, spostati sulla costa e usa Surf per nuotare insieme in mare: la richiesta è completata. Piplup nuota solo se gli parli mentre sei già trasformato in Lapras.</p>
+    <p><b>Alza il livello di abitabilità a 3.</b> Non puoi passare alla parte successiva, la richiesta <span class="en">Brighten Things Up</span>, finché non arrivi al livello di abitabilità 3. Se hai fatto le richieste dei Pokémon fin qui dovrebbe salire da solo. Se non basta, conviene raccogliere gli oggetti luccicanti sull'isola per creare nuovi habitat e scoprire altri Pokémon.</p>
+    <h4>Ricevi una richiesta da Trubbish</h4>
+    <p>Parla con Trubbish per ricevere una richiesta. Dopo aver confermato il livello di abitabilità 3 al computer e aver parlato con Tangrowth, Trubbish corre verso il Pokémon Center.</p>
+    <h4>Vai da dove arriva il rumore e rompi il muro</h4>
+    <p>Vai nel punto da cui arriva il rumore e rompi il muro con Spaccaroccia.</p>
+    <h4>Esamina Mosslax nella grotta</h4>
+    <p>Entra nella grotta ed esamina Mosslax.</p>
+    <h4>Porta Tangrowth da Mosslax</h4>
+    <p>Parla con Tangrowth e andate insieme da Mosslax. Tangrowth è grosso e non entra nella grotta se non allarghi un po' l'ingresso.</p>
+    <h4>Parte <span class="en">Brighten Things Up</span></h4>
+    <p>Andando avanti con la conversazione parte la richiesta importante <span class="en">Brighten Things Up</span>. Per svegliare Mosslax devi illuminare il paese con l'aiuto dei Pokémon.</p>
+    <h4>Ricevi una richiesta da Meowth</h4>
+    <p>Parla con Meowth per accettare una richiesta.</p>
+    <h4>Accendi i lampioni con Pawmi</h4>
+    <p>Gira con un Pokémon che genera elettricità, come Pawmi o Mareep, e accendi i lampioni. Ne bastano 3 per completare la richiesta, ma conviene accenderne di più: aiuta più avanti nella storia.</p>
+    <h4>Riferisci a Meowth</h4>
+    <p>Dopo aver acceso i lampioni, parla con Meowth per completare la richiesta.</p>
+    <h4>Parla con Torchic</h4>
+    <p>Parla con Torchic per accettare la sua richiesta. Siccome dopo aver acceso il fuoco devi tornare da lui, conviene farti accompagnare da Torchic mentre la fai.</p>
+    <h4>Crea l'habitat della cucina da resort</h4>
+    <p>Crea l'habitat della cucina da resort (<span class="en">Resort meal prep</span>). Tutti i materiali si costruiscono, e la Grande Palma è dalla parte del Pokémon Center.</p>
+    <h4>Riferisci a Torchic</h4>
+    <p>Creato l'habitat, torna da Torchic per completare la richiesta.</p>
+    <h4>Parla con Tangrowth nella grotta</h4>
+    <p>Tangrowth, nella grotta, ha un fumetto: vai a parlargli.</p>
+    <h4>Vai dove c'è confusione</h4>
+    <p>Dopo la conversazione con Tangrowth, vai verso la confusione in paese. Esaminando il Pokémon a terra parte una conversazione.</p>
+    <h4>Parla con Peakychu</h4>
+    <p>Durante la conversazione puoi parlare con Peakychu e fare amicizia.</p>
+    <h4>Porta Peakychu da Mosslax</h4>
+    <p>Riparla con Peakychu, scegli «Andiamo insieme» e portalo da Mosslax. Peakychu cammina piano e ci mette un po' ad arrivare: conviene portarti dietro Piplup o Pawmi e sistemare il paese strada facendo.</p>
+    <h4>Metti una lampada a conchiglia vicino a Mosslax</h4>
+    <p>Dopo l'evento nella grotta, costruisci una lampada a conchiglia e mettila vicino a Mosslax. Facendola accendere da Pawmi o Mareep completi la richiesta di Peakychu.</p>
+    <h4>Segui Peakychu</h4>
+    <p>Segui Peakychu mentre va verso il paese. Ti porta al mulino a vento che genera elettricità: parlandogli accetti una richiesta.</p>
+    <h4>Collega il mulino e i pali della luce</h4>
+    <p>Prendi uno dei pali della luce vicino al mulino e piazzalo. Per capire fin dove arriva: se mentre tieni in mano un palo il collegamento è possibile, lo vedi semitrasparente.</p>
+    <h4>Parla con Peakychu e accetta la richiesta</h4>
+    <p>Parla con Peakychu per sapere qual è la prossima richiesta.</p>
+    <h4>Metti il lampione del porto</h4>
+    <p>Prendi il lampione del porto lì vicino e mettilo accanto al palo che hai appena piazzato. Non c'è un punto preciso: basta che sia vicino al mulino e in un posto dove i fili arrivano al lampione.</p>
+    <h4>Accetta una richiesta da Trubbish</h4>
+    <p>Parla con Trubbish e accetta la sua richiesta.</p>
+    <h4>Sali in cima al faro con Trubbish</h4>
+    <p>La richiesta è completata quando arrivi in cima al faro insieme a Trubbish. Lungo la strada ci sono macerie e buchi: togli le macerie con Spaccaroccia e riempi i buchi con dei blocchi perché Trubbish possa passare.</p>
+    <h4>Piazza i pali e collega la cima del faro</h4>
+    <p>Dopo la richiesta di Trubbish, piazza i pali della luce e porta i fili fino in cima al faro: servirà più avanti nella storia. Per arrivare in cima usa come riferimento i pavimenti circolari grigi già presenti.</p>
+    <h4>Accetta una richiesta da Piplup</h4>
+    <p>Piplup ha un fumetto: parlagli e accetta la richiesta.</p>
+    <h4>Porta Piplup alla centrale idroelettrica</h4>
+    <p>Vai con Piplup dov'è la macchina idroelettrica.</p>
+    <h4>Rompi i blocchi dietro per far scorrere l'acqua</h4>
+    <p>Rompi i blocchi che chiudono lo stagno lì vicino perché l'acqua arrivi al canale. Quando l'acqua scorre, la macchina idroelettrica parte e la richiesta di Piplup è completata.</p>
+    <h4>Parla con Torchic e accetta la richiesta</h4>
+    <p>Parla con Torchic per accettare la sua richiesta.</p>
+    <h4>Porta Torchic alla centrale termica</h4>
+    <p>Porta Torchic dov'è la macchina termica: è subito a ovest del mulino a vento.</p>
+    <h4>Prendi lì vicino la ricetta del palo della luce</h4>
+    <p>La ricetta del palo della luce è per terra davanti alla macchina termica: non dimenticare di raccoglierla. Andando avanti nella storia i pali già presenti nella mappa non bastano e dovrai costruirne altri.</p>
+    <h4>Accendi la macchina termica</h4>
+    <p>La macchina termica si accende mettendoci dentro materiale combustibile, per esempio legname. Anche un solo pezzo dura a lungo: per la storia basta un pezzo di legname.</p>
+    <h4>Porta la luminosità a 80 punti</h4>
+    <p>La luminosità sale completando le richieste dei Pokémon legate a <span class="en">Brighten Things Up</span> e accendendo i lampioni del porto in giro per il paese. Se hai fatto tutto e non arrivi a 80, costruisci altri lampioni del porto, mettili e accendili.</p>
+    <p><b>Parla con Mosslax per controllare la luminosità.</b> Parlando con Mosslax vedi il punteggio attuale: usalo come riferimento quando vuoi sapere quanto manca.</p>
+    <h4>Parla con Peakychu nella grotta</h4>
+    <p>Arrivato a 80 punti di luminosità, parla con Peakychu nella grotta: parte un dialogo. Parlagli e accetta la richiesta.</p>
+    <h4>Manda l'elettricità di ogni centrale al dispositivo</h4>
+    <p>Collega i fili delle centrali termica, eolica e idroelettrica al dispositivo per dargli elettricità. L'elettricità passa da un palo all'altro: se finisci i pali, costruiscine e piazzane altri.</p>
+    <h4>Parla con Peakychu</h4>
+    <p>Quando le tre centrali mandano elettricità al dispositivo, parla con Peakychu: userà una mossa speciale per illuminare il paese.</p>
+    <h4>Parla con Mosslax nella grotta</h4>
+    <p>Dopo l'evento con Peakychu, vai a vedere Mosslax nella grotta: parlandogli parte un evento.</p>
+    <h4>Parla con Raikou in cima alla grotta</h4>
+    <p>Arrampicati sulla parete della grotta di Mosslax e parla con il Raikou comparso in cima. Raikou viene registrato nel Pokédex e il tuo grado sale a <span class="en">Hyper Trainer</span>.</p>
+    <h4><span class="en">Brighten Things Up</span> completata</h4>
+    <p>Dopo la conversazione con Raikou si torna a parlare con Tangrowth e gli altri. Finito l'evento, Mosslax viene registrato nel Pokédex e la richiesta importante <span class="en">Brighten Things Up</span> è completata.</p>
+    <h4>Verso la prossima zona</h4>
+    <p>Dopo aver completato i Monti Spigoloni e la Costa Uggiolina puoi andare alle Isole Brillantine. Se non hai ancora finito i Monti Spigoloni, fallo prima.</p>
+  </details>
+
+</section>
+
+<nav class="pager" aria-label="Pagine"><a href="landa.html"><small>← Indietro</small>1 · Landa Rinsecchita</a><a class="next" href="monti.html"><small>Avanti →</small>3 · Monti Spigoloni</a></nav>
+</main>
+</div>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+</script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, noarchive">
+<meta name="theme-color" content="#181c24">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pokopia">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+<title>Pokémon Pokopia — Titoli di coda e post-game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav id="nav">
+  <h1>Pokémon Pokopia</h1>
+  <div class="sub">Guida passo per passo</div>
+  <a href="index.html">Home</a>
+  <div class="group">Storia</div>
+  <a href="landa.html">1 · Landa Rinsecchita <span class="pct gp" data-page="landa.html"></span></a>
+  <a href="costa.html">2 · Costa Uggiolina <span class="pct gp" data-page="costa.html"></span></a>
+  <a href="monti.html">3 · Monti Spigoloni <span class="pct gp" data-page="monti.html"></span></a>
+  <a href="isole.html">4 · Isole Brillantine <span class="pct gp" data-page="isole.html"></span></a>
+  <a href="finale.html" aria-current="page">5 · Titoli di coda e post-game <span class="pct gp" data-page="finale.html"></span></a>
+  <div class="group">Elenchi</div>
+  <a href="missioni.html">Missioni e richieste <span class="pct gp" data-page="missioni.html"></span></a>
+  <a href="pokedex.html">Pokédex <span class="pct gp" data-page="pokedex.html"></span></a>
+  <a href="habitatdex.html">Habitatdex <span class="pct gp" data-page="habitatdex.html"></span></a>
+  <a href="mosse.html">Mosse di Ditto <span class="pct gp" data-page="mosse.html"></span></a>
+  <a href="index.html#sources">Fonti</a>
+  <button id="reset" type="button">Azzera le spunte</button>
+  <div class="sync" id="syncStatus"></div>
+  <div class="pnote">Guida amatoriale per uso personale, non ufficiale e non affiliata a Nintendo o The Pokémon Company.</div>
+  <button id="exportBtn" type="button">Scarica una copia dei progressi</button>
+  <label class="imp">Carica una copia<input type="file" id="importFile" accept="application/json,.json"></label>
+</nav>
+<button class="menu-btn" id="menuBtn" type="button">Indice</button>
+<div class="scrim" id="scrim"></div>
+<header class="mbar"><div><b>Pokémon Pokopia</b><span class="zone" id="mbZone">Titoli di coda e post-game</span></div><button id="menuBtn2" type="button">Indice</button></header>
+<main>
+<section id="end" data-zone="end">
+  <h2>5 · Titoli di coda</h2>
+  <p class="lead">Finire le quattro storie non basta. Ecco cosa serve per vedere il finale.</p>
+  <div class="bar"><i></i></div>
+  <ol class="steps">
+    <li><label><input type="checkbox" id="end1"><span class="t">Storia completata in tutte e quattro le zone: Landa Rinsecchita, Costa Uggiolina, Monti Spigoloni, Isole Brillantine.</span></label></li>
+    <li><label><input type="checkbox" id="end2"><span class="t">Livello di abitabilità 5 in ogni zona. Tangrowth te lo suggerisce dopo ogni storia, e a quel punto dovresti già essere al 3 o al 4. Serve anche per la consegna 7 qui sotto.</span></label></li>
+    <li><label><input type="checkbox" id="end3"><span class="t">I quattro Pokémon Center ricostruiti (ognuno richiede almeno un giorno di lavori).</span></label></li>
+    <li><label><input type="checkbox" id="end4"><span class="t">Tutte le 8 consegne della <span class="en">Team Initiation Challenge</span> alla torre sulla spiaggia della Landa Rinsecchita (tabella qui sotto). L'ultima avvia i titoli di coda.</span></label></li>
+  </ol>
+  <div class="note warn"><b>Le fonti non sono d'accordo sui Pokémon Center.</b> Nintendo Life li dà come obbligatori, ma un lettore dice di aver visto i titoli di coda dopo averne ricostruito uno solo. Game8 li mette tra le cose da finire a parte. Nel dubbio ricostruiscili: ti servono comunque.</div>
+
+  <h3>Le 8 consegne della torre</h3>
+  <p class="lead">La missione la prendi esaminando la torre sulla spiaggia della Landa Rinsecchita. Non puoi completarla finché non hai visitato tutte e quattro le zone. Ogni consegna ti dà una medaglia.</p>
+  <table class="list ck" data-prefix="ti">
+    <thead><tr><th></th><th>#</th><th>Cosa consegnare</th><th>Come procurarselo</th></tr></thead>
+    <tbody>
+      <tr><td><input type="checkbox" data-id="ti1"></td><td>1</td><td>10 Baccamela</td><td>Scuoti gli alberi della Landa Rinsecchita.</td></tr>
+      <tr><td><input type="checkbox" data-id="ti2"></td><td>2</td><td>10 fagioli, 10 pomodori, 10 grano</td><td>Fagioli: Landa Rinsecchita, vicino a dove trovi Drilbur o vicino alle rovine. Pomodori: Costa Uggiolina, vicino al primo ponte dopo le case. Grano: Monti Spigoloni, a sinistra del Pokémon Center.</td></tr>
+      <tr><td><input type="checkbox" data-id="ti3"></td><td>3</td><td>20 legname, 5 <span class="en">Fluff</span>, 10 carta</td><td>Legname: tronchetti a un Pokémon con specialità taglio (Scyther, Scizor). <span class="en">Fluff</span>: lo lasciano Mareep e Swablu. Carta: carta straccia a un Pokémon che ricicla (Trubbish).</td></tr>
+      <tr><td><input type="checkbox" data-id="ti4"></td><td>4</td><td>40 mattoni, 20 lingotti d'oro, 50 cemento</td><td>Mattoni: argilla a un Pokémon di fuoco (Charmander, Growlithe, Torchic). Oro: minerale d'oro dal vulcano (Spaccaroccia con Hamburger Steak) o da un'isola onirica con la bambola di Arcanine, poi fuso con un Pokémon di fuoco nella Fornace di Fusione. Cemento: betoniera + calcare + Conkeldurr.</td></tr>
+      <tr><td><input type="checkbox" data-id="ti5"></td><td>5</td><td>50 elettricità, 10 frammenti di cristallo, 5 <span class="en">Tinkagears</span></td><td>Elettricità: una ruota ad acqua in una pozza e una Fornace riempita fino a 5 tacche, collegate con pali della luce o trasmettitori senza fili alla luce rossa sul lato sinistro della torre. Cristalli: in fondo alle miniere dei Monti Spigoloni o su un'isola onirica. <span class="en">Tinkagears</span>: lingotti di ferro a Tinkmaster.</td></tr>
+      <tr><td><input type="checkbox" data-id="ti6"></td><td>6</td><td>4 letti industriali, 4 lampade da resort, 4 scrivanie da ufficio</td><td>Si costruiscono o si trovano in giro (le scrivanie sono comuni nelle Isole Brillantine, qualche lampada c'è sulla Costa Uggiolina). Le ricette si sbloccano alzando il livello di abitabilità. Letto: 2 lingotti di ferro, 2 <span class="en">Fluff</span>, 2 legname. Lampada: 1 minerale di ferro, 1 corda di liana, 1 frammento di vetro marino. Scrivania: 2 <span class="en">Pokémetal</span>.</td></tr>
+      <tr><td><input type="checkbox" data-id="ti7"></td><td>7</td><td>Lavatrice, frigorifero, Game Boy</td><td>Sono i premi del livello di abitabilità 5 rispettivamente in Costa Uggiolina, Monti Spigoloni e Isole Brillantine.</td></tr>
+      <tr><td><input type="checkbox" data-id="ti8"></td><td>8</td><td>Una foto + 2 <span class="en">Party Popper</span></td><td>Una foto qualsiasi, o una nuova con Tangrowth. Ogni <span class="en">Party Popper</span> richiede 1 carta e 1 corda di liana (uno è per te e uno per Tangrowth). Consegnarli fa partire il finale.</td></tr>
+    </tbody>
+  </table>
+  <p class="it">Nella tabella i nomi degli oggetti delle consegne 3–8 sono descrittivi: non ho trovato i nomi italiani esatti. Nel gioco li riconosci comunque.</p>
+
+</section>
+
+<section id="post" data-zone="post">
+  <h2>Post-game</h2>
+  <p class="lead">Dopo i titoli di coda si continua a costruire. Queste sono le cose da non perdere.</p>
+  <div class="bar"><i></i></div>
+  <ol class="steps">
+    <li><label><input type="checkbox" id="post1"><span class="t"><b>Magnetascesa (l'ultima trasformazione).</b> Dopo il finale, nel buco dove c'era la torre misteriosa compare un <span class="pk">Magnemite</span> che ti chiede l'habitat <b>Magazzino</b>: Cavi Aggrovigliati + un Lampione acceso + Barile Metallico + Unità di Controllo. Cavi e Barile sono lì vicino, l'Unità di Controllo è sull'isola a nord-est delle Isole Brillantine (quella con uffici e palazzi in rovina). Per il lampione va bene una lampada a fungo, che non ha bisogno di corrente. Costruisci l'habitat ovunque nella Landa Rinsecchita e riparla con Magnemite: impari <span class="mv">Magnetascesa</span>, che ti fa salire e scendere in volo e piazzare o assorbire blocchi.</span></label></li>
+    <li><label><input type="checkbox" id="post2"><span class="t"><b>Sub.</b> Dopo la storia della Costa Uggiolina, <span class="pk">Manaphy</span> ti insegna <span class="mv">Sub</span> su un'isola nell'oceano. Serve il gioco aggiornato. È necessaria per raggiungere la zona dell'Expansion Pass, ma la puoi ottenere anche senza DLC.</span></label></li>
+    <li><label><input type="checkbox" id="post3"><span class="t">Livello di abitabilità 5 e Pokémon Center ricostruiti ovunque, se non li hai già fatti.</span></label></li>
+    <li><label><input type="checkbox" id="post4"><span class="t">Un'altra festa ai Monti Spigoloni per invitare Volcanion in paese.</span></label></li>
+    <li><label><input type="checkbox" id="post5"><span class="t">Leggendari opzionali (vedi la tabella qui sotto).</span></label></li>
+    <li><label><input type="checkbox" id="post6"><span class="t">Completare il Pokédex base: 300 Pokémon. Completarlo dà delle ricompense speciali.</span></label></li>
+  </ol>
+  <div class="note"><b>Villabianca</b> è la zona libera oltre il ponte della Landa Rinsecchita: niente storia, la usi per costruire e per il multigiocatore (isole tra le nuvole e costruzione cooperativa). La zona sottomarina dell'Expansion Pass a pagamento (<span class="en">Bubbly Basin</span>) ha una storia sua, che qui non è coperta.</div>
+</section>
+
+<section id="legend">
+  <h2>Leggendari e mitici</h2>
+  <details open><summary>Mostra la tabella (contiene spoiler)</summary>
+  <table class="list ck" data-prefix="lg">
+    <thead><tr><th></th><th>Pokémon</th><th>Come ottenerlo</th></tr></thead>
+    <tbody>
+      <tr><td><input type="checkbox" data-id="lg1"></td><td class="pk">Kyogre</td><td>Storia della Landa Rinsecchita. Più tardi ricompare sulla costa per parlare.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg2"></td><td class="pk">Raikou</td><td>Storia della Costa Uggiolina.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg3"></td><td class="pk">Volcanion</td><td>Storia dei Monti Spigoloni. Con una seconda festa lo inviti in paese.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg4"></td><td class="pk">Mewtwo</td><td>Storia delle Isole Brillantine. Più tardi riappare nelle grotte dell'isola di Dragonite: se non c'è, riprova il giorno dopo.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg5"></td><td class="pk">Entei</td><td>Isola onirica della bambola di Arcanine, nella grotta dietro un muro di materiale diverso.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg6"></td><td class="pk">Suicune</td><td>Isola onirica della bambola di Eevee.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg7"></td><td class="pk">Articuno, Zapdos, Moltres</td><td>A Villabianca: raccogli gli schemi sugli altari di pietra delle tre isole principali e costruisci i templi. Dopo circa un giorno entra in ciascun edificio.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg8"></td><td class="pk">Lugia, Ho-Oh</td><td>Dopo aver registrato tutti e tre i membri di un trio ricevi lo schema della campana corrispondente (servono 5 piume). Piazza la campana e suonala: Ho-Oh arriva con il sereno, Lugia con la pioggia.</td></tr>
+      <tr><td><input type="checkbox" data-id="lg9"></td><td class="pk">Mew</td><td>Raccogli le 27 tessere misteriose, che escono dai blocchi con un riflesso dorato. A nord-est del Pokémon Center della Landa Rinsecchita scava con Spaccaroccia fino a una stanza con il Muro Misterioso: mettici tutti i pezzi e compare Mew.</td></tr>
+    </tbody>
+  </table>
+  </details>
+</section>
+
+<nav class="pager" aria-label="Pagine"><a href="isole.html"><small>← Indietro</small>4 · Isole Brillantine</a><a class="next" href="missioni.html"><small>Avanti →</small>Missioni e richieste</a></nav>
+</main>
+</div>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) { window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
+</script>
+</body>
+</html>
