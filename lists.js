@@ -3,6 +3,10 @@
   var DATA = window.PKDATA;
   var ZN = {W:'Landa Rinsecchita',B:'Costa Uggiolina',R:'Monti Spigoloni',S:'Isole Brillantine',P:'Villabianca',X:'Ovunque / extra',A:'Tutte le zone'};
   var st = PKS.data;
+  var IMG = /github\.io$|^localhost$|^127\./.test(location.hostname);
+  function spSlug(n){ return n==='Wooper di Paldea' ? 'paldean-wooper' : n.toLowerCase().replace(/[.'\u2019]/g,'').replace(/\s+/g,'-'); }
+  function spr(d){ return IMG ? '<img class="spr" loading="lazy" src="https://assets.pokopiaguide.com/pokemon/'+spSlug(d.name)+'.png" alt="" onerror="this.remove()">' : ''; }
+  function hic(h){ return IMG ? '<img class="hic" loading="lazy" src="https://pokopiaguide.com/images/habitats/habitat_'+parseInt(h.n,10)+'.png" alt="" onerror="this.remove()">' : ''; }
   function $(id){ return document.getElementById(id); }
   function esc(t){ return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function strip(h){ var d=document.createElement('div'); d.innerHTML=h; return (d.textContent||'').toLowerCase(); }
@@ -19,9 +23,9 @@
   var all = {
     rq: {items:DATA.reqs, row:function(r){ return '<tr'+(st[r.id]?' class="done"':'')+'>'+rowCb(r.id)+'<td><span class="zt">'+ZN[r.z]+'</span></td><td><span class="ty ty-'+r.t+'">'+r.t+'</span></td><td>'+esc(r.who)+'</td><td>'+esc(r.obj)+'<span class="rq-title en">'+esc(r.title)+'</span></td></tr>'; },
          filt:function(r,z,q){ var t=$('rqType').value; return (!z||r.z===z)&&(!t||r.t===t)&&(!q||r._s.indexOf(q)>-1); }},
-    pd: {items:DATA.dex, row:function(d){ return '<tr'+(st[d.id]?' class="done"':'')+'>'+rowCb(d.id)+'<td class="num">'+d.n+'</td><td><b>'+esc(d.name)+'</b><br><span class="zt">'+ZN[d.z]+'</span></td><td>'+d.where+'</td><td>'+d.spec+'</td><td>'+d.ideal+'</td><td>'+d.fl+'</td></tr>'; },
+    pd: {items:DATA.dex, row:function(d){ return '<tr'+(st[d.id]?' class="done"':'')+'>'+rowCb(d.id)+'<td class="num">'+d.n+'</td><td>'+spr(d)+'<b><a class="pgl" href="https://pokopiaguide.com/pokedex/'+spSlug(d.name)+'" target="_blank" rel="noopener">'+esc(d.name)+'</a></b><br><span class="zt">'+ZN[d.z]+'</span></td><td>'+d.where+'</td><td>'+d.spec+'</td><td>'+d.ideal+'</td><td>'+d.fl+'</td></tr>'; },
          filt:function(d,z,q){ return (!z||d.z===z)&&(!q||d._s.indexOf(q)>-1); }},
-    hd: {items:DATA.habs, row:function(h){ var nm=h.it?'<b>'+esc(h.it)+'</b>':'<b><span class="en">'+esc(h.en)+'</span></b>'; var ph=h.img?' <a class="ph btn" href="'+h.img+'" target="_blank" rel="noopener">Foto ↗</a>':''; var cd=(h.conds&&h.conds.length)?'<br><span class="cond">'+esc(h.conds.join(' · '))+'</span>':''; return '<tr'+(st[h.id]?' class="done"':'')+'>'+rowCb(h.id)+'<td class="num">'+h.n+'</td><td>'+nm+'<br><span class="zt">'+ZN[h.z]+'</span>'+ph+'</td><td>'+h.crit+'</td><td>'+esc(h.mons.join(', '))+cd+'</td></tr>'; },
+    hd: {items:DATA.habs, row:function(h){ var nm=h.it?'<b>'+esc(h.it)+'</b>':'<b><span class="en">'+esc(h.en)+'</span></b>'; var ph=h.img?' <a class="ph btn" href="'+h.img+'" target="_blank" rel="noopener">Foto ↗</a>':''; var cd=(h.conds&&h.conds.length)?'<br><span class="cond">'+esc(h.conds.join(' · '))+'</span>':''; return '<tr'+(st[h.id]?' class="done"':'')+'>'+rowCb(h.id)+'<td class="num">'+h.n+'</td><td>'+hic(h)+nm+'<br><span class="zt">'+ZN[h.z]+'</span>'+ph+'</td><td>'+h.crit+'</td><td>'+esc(h.mons.join(', '))+cd+'</td></tr>'; },
          filt:function(h,z,q){ return (!z||h.z===z)&&(!q||h._s.indexOf(q)>-1); }}
   };
   var views = {};
